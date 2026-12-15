@@ -2,3 +2,5 @@ body{font-family:-apple-system,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-
 h1{font-size:24px;margin:8px 0 4px}h2{font-size:18px;margin:28px 0 6px;color:#1d9e75}
 p,li{font-size:15px}.date{color:#5e7f76;font-size:13px}a{color:#e5795a}
 header{display:flex;align-items:center;gap:10px;margin-bottom:18px}header img{width:44px;height:44px;border-radius:10px}
+
+footer{margin:40px 0 20px;text-align:center;font-size:13px;color:#888}
